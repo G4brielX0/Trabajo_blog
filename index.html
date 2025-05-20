@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Blog Personal</title>
+    <link rel="stylesheet" href="estilos.css"> <!-- Archivo externo de estilos CSS -->
+</head>
+<body>
+    <!-- Encabezado del blog con botón para modo oscuro -->
+    <header>
+        <h1>Mi Blog Personal</h1>
+        <button id="darkModeToggle">Modo Oscuro</button>
+    </header>
+
+    <main>
+        <!-- Primer artículo -->
+        <article class="entrada">
+            <a href="entrada1.html">
+                <h2>Primera Entrada: La Aventura Comienza</h2>
+            </a>
+            <img src="https://blog.walthercuro.com/wp-content/uploads/2024/10/maquetacion-email-html.png" alt="Aventura" width="300">
+            <p>Esta es la primera entrada de mi blog. Aquí contaré mis primeras experiencias y el como lo fui desarrollando desde 0</p>
+            <a href="entrada1.html" class="leer-mas">Leer más</a>
+            <footer>
+                <p>Publicado el <time datetime="2024-05-20">19 de Mayo de 2025</time> por Gabriel Ruiz</p>
+            </footer>
+        </article>
+
+        <!-- Segundo artículo -->
+        <article class="entrada">
+            <a href="entrada2.html">
+                <h2>Segunda Entrada: Descubriendo Nuevos Horizontes</h2>
+            </a>
+            <img src="https://www.hostinger.com/ar/tutoriales/wp-content/uploads/sites/38/2021/05/diferencia-entre-html-y-html5-1536x674.jpg"
+                alt="Horizonte" width="300">
+            <p>HTML es el lenguaje que usamos para estructurar páginas web, mientras que HTML5 es su versión más moderna y mejorada...</p>
+            <a href="entrada2.html" class="leer-mas">Leer más</a>
+            <footer>
+                <p>Publicado el <time datetime="2024-05-25">25 de Mayo de 2024</time> por Gabriel Ruiz</p>
+            </footer>
+        </article>
+
+        <!-- Tercer artículo con video -->
+        <article class="entrada">
+            <a href="entrada3.html">
+                <h2>¿Qué es HTML?</h2>
+            </a>
+            <p>En esta parte logré agregar un video de YouTube donde se explica qué es el HTML y cómo funciona.</p>
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/EvKm8yhM7V8" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </div>
+            <a href="entrada3.html" class="leer-mas">Leer más</a>
+            <footer>
+                <p>Publicado el <time datetime="2025-05-19">19 de Mayo de 2025</time> por Gabriel Ruiz</p>
+            </footer>
+        </article>
+    </main>
+
+    <!-- Información personal -->
+    <aside>
+        <h3>Sobre mí</h3>
+        <p>Soy Gabriel Ruiz, un apasionado por la tecnología y el desarrollo...</p>
+    </aside>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2025 Mi Blog Personal</p>
+    </footer>
+
+    <!-- Script para modo oscuro -->
+    <script src="modoOscuro.js"></script>
+</body>
+</html>
+
